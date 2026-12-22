@@ -41,11 +41,13 @@ void main() {
 /// This tracer is only used for testing.
 class TestTracer extends AbstractTracer {
   @override
-  NoopSpan? startSpan(String operationName,
-      {SpanContext? childOf,
-      List<Reference>? references,
-      Map<String, dynamic>? tags,
-      DateTime? startTime}) {
+  NoopSpan? startSpan(
+    String operationName, {
+    SpanContext? childOf,
+    List<Reference>? references,
+    Map<String, dynamic>? tags,
+    DateTime? startTime,
+  }) {
     return null;
   }
 

@@ -29,9 +29,10 @@ void main() {
       int expectedSpanId = 2;
       bool expectedSampled = false;
       SpanContext context = SpanContext(
-          traceId: expectedTraceId,
-          spanId: expectedSpanId,
-          sampled: expectedSampled);
+        traceId: expectedTraceId,
+        spanId: expectedSpanId,
+        sampled: expectedSampled,
+      );
       expect(context.traceId, expectedTraceId);
       expect(context.spanId, expectedSpanId);
       expect(context.sampled, expectedSampled);
