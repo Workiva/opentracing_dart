@@ -36,7 +36,6 @@ linter:
     # http://dart-lang.github.io/linter/lints/always_require_non_null_named_parameters.html
     # recommendation: recommended
     # 0 issues
-    - always_require_non_null_named_parameters
 
     # Specify type annotations.
     # http://dart-lang.github.io/linter/lints/always_specify_types.html
@@ -121,7 +120,6 @@ linter:
     # http://dart-lang.github.io/linter/lints/avoid_null_checks_in_equality_operators.html
     # recommendation: recommended
     # 0 issues
-    - avoid_null_checks_in_equality_operators
 
     # Avoid positional boolean parameters.
     # http://dart-lang.github.io/linter/lints/avoid_positional_boolean_parameters.html
@@ -133,7 +131,6 @@ linter:
     # http://dart-lang.github.io/linter/lints/avoid_private_typedef_functions.html
     # recommendation: optional
     # 0 issues
-    - avoid_private_typedef_functions
 
     # Avoid relative imports for files in `lib/`.
     # http://dart-lang.github.io/linter/lints/avoid_relative_lib_imports.html
@@ -158,7 +155,6 @@ linter:
     # http://dart-lang.github.io/linter/lints/avoid_returning_null.html
     # recommendation: recommended
     # 0 issues
-    - avoid_returning_null
 
     # Avoid returning this from methods just to enable a fluent interface.
     # http://dart-lang.github.io/linter/lints/avoid_returning_this.html
@@ -290,13 +286,11 @@ linter:
     # http://dart-lang.github.io/linter/lints/invariant_booleans.html
     # recommendation: required
     # 0 issues
-    - invariant_booleans
 
     # Invocation of Iterable<E>.contains with references of unrelated types.
     # http://dart-lang.github.io/linter/lints/iterable_contains_unrelated_type.html
     # recommendation: required
     # 0 issues
-    - iterable_contains_unrelated_type
 
     # Join return statement with assignment when possible.
     # http://dart-lang.github.io/linter/lints/join_return_with_assignment.html
@@ -320,7 +314,6 @@ linter:
     # http://dart-lang.github.io/linter/lints/list_remove_unrelated_type.html
     # recommendation: required
     # 0 issues
-    - list_remove_unrelated_type
 
     # Boolean expression composed only with literals.
     # http://dart-lang.github.io/linter/lints/literal_only_boolean_expressions.html
@@ -357,7 +350,6 @@ linter:
     # http://dart-lang.github.io/linter/lints/one_member_abstracts.html
     # recommendation: optional
     # 0 issues
-    - one_member_abstracts
 
     # Only throw instances of classes extending either Exception or Error.
     # http://dart-lang.github.io/linter/lints/only_throw_errors.html
@@ -375,7 +367,6 @@ linter:
     # http://dart-lang.github.io/linter/lints/package_api_docs.html
     # recommendation: optional
     # 0 issues
-    - package_api_docs
 
     # Use `lowercase_with_underscores` for package names.
     # http://dart-lang.github.io/linter/lints/package_names.html

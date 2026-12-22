@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Maintenance:** Upgrade to Dart 3.13. Raise the minimum SDK constraint to
+  `>=3.13.0 <4.0.0`.
+
 ## 1.1.0 - 2025-02-27
 
 - Updated CI and widened dependency ranges to allow analyzer 10 https://github.com/Workiva/opentracing_dart/pull/68
