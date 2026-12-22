@@ -26,11 +26,13 @@ class NoopTracer extends AbstractTracer {
   static ScopeManager? _scopeManager = NoopScopeManager();
 
   @override
-  NoopSpan startSpan(String operationName,
-      {SpanContext? childOf,
-      List<Reference>? references,
-      Map<String, dynamic>? tags,
-      DateTime? startTime}) {
+  NoopSpan startSpan(
+    String operationName, {
+    SpanContext? childOf,
+    List<Reference>? references,
+    Map<String, dynamic>? tags,
+    DateTime? startTime,
+  }) {
     return scopeManager!.active!.span as NoopSpan;
   }
 

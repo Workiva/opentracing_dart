@@ -106,9 +106,11 @@ abstract class AbstractTracer {
   ///     Span child = Tracer.startSpan(operationName: 'Subroutine', {
   ///         references: [Tracer.childOf(parent.context())],
   ///     });
-  Span? startSpan(String operationName,
-      {SpanContext? childOf,
-      List<Reference>? references,
-      Map<String, dynamic>? tags,
-      DateTime? startTime});
+  Span? startSpan(
+    String operationName, {
+    SpanContext? childOf,
+    List<Reference>? references,
+    Map<String, dynamic>? tags,
+    DateTime? startTime,
+  });
 }

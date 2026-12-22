@@ -31,15 +31,18 @@ void runSuccessCase() {
   Span span = tracer.startSpan('http_request')!;
   span.whenFinished.then(onFinished);
 
-  HttpRequest.getString('http://httpstat.us/200').then((String result) {
-    span.log('data_received', payload: result);
-  }).catchError((dynamic error) {
-    span.log('request_error', payload: error);
-  }).whenComplete(() {
-    span
-      ..log('request_end')
-      ..finish();
-  });
+  HttpRequest.getString('http://httpstat.us/200')
+      .then((String result) {
+        span.log('data_received', payload: result);
+      })
+      .catchError((dynamic error) {
+        span.log('request_error', payload: error);
+      })
+      .whenComplete(() {
+        span
+          ..log('request_end')
+          ..finish();
+      });
 }
 
 /// Runs the failure case
@@ -47,15 +50,18 @@ void runFailureCase() {
   Span span = tracer.startSpan('http_request')!;
   span.whenFinished.then(onFinished);
 
-  HttpRequest.getString('http://httpstat.us/500').then((String result) {
-    span.log('data_received', payload: result);
-  }).catchError((error) {
-    span.log('request_error', payload: error);
-  }).whenComplete(() {
-    span
-      ..log('request_end')
-      ..finish();
-  });
+  HttpRequest.getString('http://httpstat.us/500')
+      .then((String result) {
+        span.log('data_received', payload: result);
+      })
+      .catchError((error) {
+        span.log('request_error', payload: error);
+      })
+      .whenComplete(() {
+        span
+          ..log('request_end')
+          ..finish();
+      });
 }
 
 void main() {

@@ -13,6 +13,7 @@
 // limitations under the License.
 
 import 'dart:typed_data';
+
 import 'package:test/test.dart';
 import 'package:opentracing/opentracing.dart';
 
